@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Contrato</title>
+    <link rel="stylesheet" href="/menu/index.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cadastro de contratos </h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="/menu/index.html">Orçamentos</a></li>
+                <li><a href="/adicionar contratos/contratos.html">Adicionar Contrato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contract-form-container">
+        <form id="new-contract-form">
+            <div class="form-group">
+                <label for="titulo-contrato">Título do Contrato:</label>
+                <input type="text" id="titulo-contrato" name="titulo-contrato" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="descricao-contrato">Descrição:</label>
+                <textarea id="descricao-contrato" name="descricao-contrato" rows="4" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="valor-contrato">Valor (R$):</label>
+                <input type="number" id="valor-contrato" name="valor-contrato" step="0.01" required>
+            </div>
+
+            <div class="form-group">
+                <label for="data-vencimento">Data de Vencimento:</label>
+                <input type="date" id="data-vencimento" name="data-vencimento" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cliente">Nome do Cliente:</label>
+                <input type="text" id="cliente" name="cliente" required>
+            </div>
+            
+            <button type="submit" id="add-contract-btn">Adicionar Contrato</button>
+        </form>
+    </main>
+
+    <script src="script-contratos.js"></script>
+</body>
+</html>

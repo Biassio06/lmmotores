@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L.M Motores Ltda</title>
+    <link rel="stylesheet" href="/menu/index.css">
+</head>
+<body>
+
+    <header>
+        <h1>L.M Motores Ltda</h1>
+        
+        <div class="header-controls">
+            <input type="search" id="search-bar" placeholder="Buscar por título ou cliente...">
+        <nav class="main-nav">
+            <ul>
+                <li><a href="/menu/index.html">Orçamentos</a></li>
+                <li><a href="/adicionar contratos/contratos.html">Adicionar Contrato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kanban-board">
+        <div class="kanban-column" id="to-do">
+            <h2>A Fazer</h2>
+            <div class="column-total" id="to-do-total">Total: R$ 0,00</div>
+            </div>
+
+        <div class="kanban-column" id="in-progress">
+            <h2>Em Progresso</h2>
+            <div class="column-total" id="in-progress-total">Total: R$ 0,00</div>
+        </div>
+
+        <div class="kanban-column" id="done">
+            <h2>Concluído</h2>
+            <div class="column-total" id="done-total">Total: R$ 0,00</div>
+        </div>
+    </main>
+    
+    <script src="/menu/index.js"></script>
+
+    <div id="edit-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h2>Editar Contrato</h2>
+            <form id="edit-contract-form">
+                <input type="hidden" id="edit-contrato-id">
+
+                <div class="form-group">
+                    <label for="edit-titulo-contrato">Título do Contrato:</label>
+                    <input type="text" id="edit-titulo-contrato" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-cliente">Nome do Cliente:</label>
+                    <input type="text" id="edit-cliente" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-descricao-contrato">Descrição:</label>
+                    <textarea id="edit-descricao-contrato" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="edit-data-vencimento">Data de Vencimento:</label>
+                    <input type="date" id="edit-data-vencimento" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-valor-contrato">Valor (R$):</label>
+                    <input type="number" id="edit-valor-contrato" step="0.01" required>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="submit" class="btn-salvar">Salvar Alterações</button>
+                    <button type="button" id="cancel-edit-btn" class="btn-cancelar">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
